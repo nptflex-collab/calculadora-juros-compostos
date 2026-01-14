@@ -1,0 +1,5 @@
+{
+  "name": "Simulador de Juros Compostos",
+  "description": "Uma calculadora avançada para simular juros compostos e planejar seus investimentos para atingir R$ 1 milhão. Visualize o crescimento do seu patrimônio com gráficos e tabelas detalhadas.",
+  "requestFramePermissions": []
+}
